@@ -2,10 +2,9 @@
 
 # PAAC: Privacy-Aware Agentic Device-Cloud Collaboration
 
-[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-4B44CE?style=flat)](https://liangqiyuan.github.io/PAAC/)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.08646-B31B1B?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.08646)
+[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-4B44CE?style=flat)](https://neurips.cc/virtual/2026/loc/atlanta/poster/149491)
 [![Project Page](https://img.shields.io/badge/Project-Page-1F72FF?style=flat&logo=googlechrome&logoColor=white)](https://liangqiyuan.github.io/PAAC/)
-[![Python 3.10](https://img.shields.io/badge/Python-3.10-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/downloads/release/python-31012/)
 
 Official implementation of **PAAC: Privacy-Aware Agentic Device-Cloud Collaboration**, accepted at **NeurIPS 2026**.
 
